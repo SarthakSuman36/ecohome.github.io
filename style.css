@@ -1,0 +1,372 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: orbitron, 'Segoe UI', Roboto, Oxygen, Ubuntu;
+}
+
+:root {
+    overflow-x: hidden;
+    --bg1: rgb(4, 1, 10);
+    --color1: rgb(206, 205, 199);
+}
+
+body {
+    width: 100vw;
+}
+
+#wrapper1 {
+    height: 270vh;
+    width: 100%;
+}
+
+#panel1 {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    background-color: var(--bg1);
+    color: var(--color1);
+}
+
+#text1 {
+    position: relative;
+    top: 85%;
+    left: 6%;
+    font-size: 2rem;
+}
+
+#text2 {
+    position: relative;
+    top: 2%;
+    left: 58%;
+    font-size: 1rem;
+    line-height: 2;
+}
+
+#img1 {
+    width: 170px;
+    height: 170px;
+    border-radius: 100px;
+    border: solid skyblue 3px;
+    position: relative;
+    z-index: -1;
+    top: -184px;
+    left: 617px;
+    filter: brightness(0.8);
+
+}
+
+#img2 {
+    width: 170px;
+    height: 170px;
+    border-radius: 100px;
+    border: solid skyblue 3px;
+    position: relative;
+    z-index: -2;
+    top: 19px;
+    left: 690px;
+    filter: brightness(0.9);
+}
+
+#img3 {
+    width: 170px;
+    height: 170px;
+    border-radius: 100px;
+    border: solid skyblue 3px;
+    position: relative;
+    z-index: -3;
+    top: 200px;
+    left: 169px;
+    filter: brightness(0.6);
+}
+
+#img4 {
+    width: 170px;
+    height: 170px;
+    border-radius: 100px;
+    border: solid skyblue 3px;
+    position: relative;
+    z-index: -4;
+    top: -94px;
+    left: -357px;
+    filter: brightness(0.7);
+}
+
+#img5 {
+    width: 170px;
+    height: 170px;
+    border-radius: 100px;
+    border: solid skyblue 3px;
+    position: relative;
+    z-index: -5;
+    top: 250px;
+    left: 409px;
+    filter: brightness(0.7);
+}
+
+#wrapper2 {
+    height: 200vh;
+    width: 100%;
+}
+
+#panel2 {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    background-color: var(--bg1);
+    color: var(--color1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#text3 {
+    position: absolute;
+    top: 77%;
+    align-self: center;
+    font-size: 3rem;
+}
+
+#features {
+    width: 70vw;
+    position: relative;
+    top: -10vh;
+    border: solid black 4px;
+    border-radius: 20px;
+    display: flex;
+    gap: 0;
+}
+
+.feature {
+    width: 25%;
+}
+
+.feature:first-child {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.feature:last-child {
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+#wrapper3 {
+    height: 300vh;
+    width: 100%;
+}
+
+#panel3 {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    background-color: var(--bg1);
+    color: var(--color1);
+    font-size: 0.8rem;
+}
+
+#battery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    width: 15vw;
+    height: 65vh;
+    /* border: solid black 5px; */
+    position: sticky;
+    top: 15vh;
+    left: 50px;
+}
+
+#head {
+    width: 20%;
+    height: 3%;
+    border: solid black 5px;
+    border-radius: 0.6vw;
+    border-bottom: none;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: cyan;
+}
+
+#body {
+    width: 100%;
+    height: 97%;
+    border: solid black 5px;
+    border-radius: 2vw;
+}
+
+.tick {
+    width: 100%;
+    height: 25%;
+    /* border: solid black 5px; */
+}
+
+#tick1 {
+    background-color: darkred;
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+}
+
+#tick2 {
+    background-color: rgb(168, 94, 4);
+}
+
+#tick3 {
+    background-color: rgb(143, 143, 5);
+}
+
+#tick4 {
+    background-color: darkgreen;
+    border-bottom-left-radius: inherit;
+    border-bottom-right-radius: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#line {
+    position: absolute;
+    top: 10px;
+    justify-self: center;
+    transform: scale(3);
+}
+
+#text4 {
+    position: absolute;
+    top: 20%;
+    left: 330px;
+}
+
+#text5 {
+    position: absolute;
+    top: 40%;
+    right: 300px;
+}
+
+#text6 {
+    width: 25%;
+    position: absolute;
+    top: 60%;
+    left: 350px;
+}
+
+#text7 {
+    width: 35%;
+    position: absolute;
+    top: 80%;
+    right: 160px;
+}
+
+#leaf {
+    width: 50%;
+    opacity: 0;
+}
+
+#wrapper4 {
+    width: 100%;
+    height: 100vh;
+}
+
+#panel4 {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    background-color: var(--bg1);
+    color: var(--color1);
+}
+
+.swiper {
+    height: 100%;
+    width: 100%;
+    background-color: var(--bg1);
+    padding: 30px;
+}
+
+/* 
+.swiper-wrapper {
+    background-color: #555;
+} */
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 70px;
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-button-next {
+    transform: translateX(-150px);
+}
+
+.swiper-button-prev {
+    transform: translateX(150px);
+}
+
+.swiper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    top: 0;
+    left: 0;
+    z-index: -10;
+}
+
+.swiper h2 {
+    position: absolute;
+    font-size: 3.5rem;
+    top: 50%;
+    left: 17%;
+    /* z-index: 0; */
+}
+
+.swiper p {
+    width: 50%;
+    position: absolute;
+    top: 65%;
+    left: 17%;
+    font-size: 3rem;
+}
+
+.swipertext.one {
+    color: white;
+}
+
+.swipertext.two {
+    color: rgb(94, 12, 12);
+}
+
+.swipertext.three {
+    color: chocolate;
+}
+
+.swipertext.four {
+    color: rgb(57, 146, 116);
+}
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg1);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    /* border: 1px solid #f1f1f1; */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #555;
+}
